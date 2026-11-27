@@ -164,16 +164,25 @@
   </tr>
   <tr>
   <td width="50%" valign="top">
+      <h3>⚙️ <a href="https://github.com/OscarRenilla/CI-CD.git">Tasks API - CI/CD</a></h3>
+      <blockquote>API REST con pipelines completos de integración y despliegue continuo (tests unitarios, integración con Testcontainers, E2E en Docker y documentación OpenAPI en GitHub Pages).<br><br>🔗 <a href="https://oscarrenilla.github.io/CI-CD/">Ver documentación</a></blockquote>
+      <code>Node.js</code> <code>Express</code> <code>PostgreSQL</code> <code>Docker</code> <code>GitHub Actions</code> <code>OpenAPI</code>
+    </td>
+    <td width="50%" valign="top">
       <h3>🚗 <a href="https://github.com/OscarRenilla/ProyectoFinal_3-Eval_Programacion-LM">Concesionario</a></h3>
       <blockquote>Gestión de concesionario - Proyecto final de evaluación con CRUD completo y base de datos SQL.<br><br>🔗 <a href="https://concesionario-two.vercel.app/">Ver en vivo</a></blockquote>
       <code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>Java</code> <code>Spring Boot</code> <code>SQL</code>
+    </td>
+  </tr>
+  <tr>
+  <td width="50%" valign="top">
+      <!-- Añadir aquí siguiente proyecto cuando se pueda -->
     </td>
     <td width="50%" valign="top">
       <h3>🌐 <a href="https://github.com/OscarRenilla/MiPortfolio">Mi Portfolio</a></h3>
       <blockquote>Portfolio web personal con modo oscuro, filtrado dinámico de proyectos y diseño responsive.<br><br>🔗 <a href="https://oscar-renilla-portfolio.vercel.app/">Ver en vivo</a></blockquote>
       <code>HTML</code> <code>CSS</code> <code>JavaScript</code>
     </td>
-    
   </tr>
 </table>
 
