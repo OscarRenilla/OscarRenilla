@@ -175,8 +175,10 @@
     </td>
   </tr>
   <tr>
-  <td width="50%" valign="top">
-      <!-- Añadir aquí siguiente proyecto cuando se pueda -->
+    <td width="50%" valign="top">
+      <h3>📊 <a href="https://github.com/OscarRenilla/gestor-notas">Gestor de Notas</a></h3>
+      <blockquote>Aplicación web y extensión de navegador para importar, analizar y gestionar calificaciones académicas mediante JSON, CSV o scripts de consola, con estadísticas y exportación.<br><br>🔗 <a href="https://oscarrenilla.github.io/gestor-notas/">Ver en vivo</a></blockquote>
+      <code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>Chrome Extension</code>
     </td>
     <td width="50%" valign="top">
       <h3>🌐 <a href="https://github.com/OscarRenilla/MiPortfolio">Mi Portfolio</a></h3>
