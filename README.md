@@ -173,7 +173,7 @@
     <td width="50%" valign="top">
       <h3>☁️ <a href="https://github.com/OscarRenilla/ORION_S3.git">ORION S3</a></h3>
       <blockquote>Sistema de almacenamiento de objetos compatible con Amazon S3 mediante RustFS. Administración de buckets, control de acceso IAM, versionado, replicación entre servidores y estrategias de copias de seguridad y recuperación ante desastres con Docker y Restic.</blockquote>
-      <code>Docker</code><code>Docker Compose</code><code>RustFS</code><code>AWS CLI</code><code>Amazon S3<code><code>PowerShell<code><code>Restic</code><code>JSON</code>
+      <code>Docker</code> <code>Docker Compose</code> <code>Amazon S3</code> <code>RustFS</code> <code>AWS CLI</code> <code>PowerShell</code> <code>Restic</code> <code>JSON</code>
     </td>
   </tr>
   <tr>
