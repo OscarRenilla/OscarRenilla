@@ -183,7 +183,7 @@
       <code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>Chrome Extension</code>
     </td>
     <td width="50%" valign="top">
-      <h3>💳 <a href="https://github.com/OscarRenilla/gestor-bocadillos">Gestor de Cuentas Escolar - (En desarrollo)</a></h3>
+      <h3>💳 <a href="https://github.com/OscarRenilla">Gestor de Cuentas Escolar - (En desarrollo)</a></h3>
       <h4>🏫 En uso real en un centro educativo❗</h4>      
       <blockquote>Aplicación web local para gestionar pedidos diarios de bocadillos en portería, control de cobros y facturación en secretaría/administración, con listado imprimible para comedor y exportación a CSV/Excel.<br><br><!--🔗 <a href="https://enlace.com">Ver en vivo</a> ¡¡¡SUBIR A VERCEL PARA AÑADIR VISTA PREVIA DESDE AQUÍ!!! --></blockquote>
       <code>Python</code> <code>Flask</code> <code>SQLite</code> <code>HTML</code> <code>CSS</code> <code>JavaScript</code>
