@@ -26,7 +26,7 @@
 
 - 🎓 Estudiante de **2º de DAM** (Desarrollo de Aplicaciones Multiplataforma)
 - 🔐 Cursando el **Máster en Ciberseguridad** en Prometeo by The Power
-- 🤖 Cursando el **Máster en AI Engineering** en Prometeo by The Power 
+- 🤖 Cursando el **Máster en AI Engineering** en Prometeo by The Power
 - ☕ **Backend & Acceso a Datos**: Diseño de APIs REST con **Spring Boot**, **Spring Data JPA** y persistencia en **PostgreSQL**
 - 🐳 **Cloud & DevOps**: Contenerización de servicios con **Docker** y **Docker Compose** (networking, volúmenes persistentes y bind mounts)
 - 📱 Desarrollando apps **Android nativas** con Kotlin y videojuegos en **Unity** (C#)
@@ -39,6 +39,7 @@
 ## 💻 `> ls -la /stack_tecnológico`
 
 ### ⚙️ `./lenguajes`
+
 <p>
   <img src="https://img.shields.io/badge/Java-000000?style=for-the-badge&logo=openjdk&logoColor=ED8B00"/>
   <img src="https://img.shields.io/badge/Kotlin-000000?style=for-the-badge&logo=kotlin&logoColor=7F52FF"/>
@@ -51,6 +52,7 @@
 </p>
 
 ### 🛠️ `./frameworks_y_herramientas`
+
 <p>
   <img src="https://img.shields.io/badge/Spring_Boot-000000?style=for-the-badge&logo=springboot&logoColor=6DB33F"/>
   <img src="https://img.shields.io/badge/Spring_Data_JPA-000000?style=for-the-badge&logo=spring&logoColor=6DB33F"/>
@@ -64,6 +66,7 @@
 </p>
 
 ### ☁️ `./cloud_devops_y_bases_de_datos`
+
 <p>
   <img src="https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker&logoColor=2496ED"/>
   <img src="https://img.shields.io/badge/Docker_Compose-000000?style=for-the-badge&logo=docker&logoColor=2496ED"/>
@@ -73,7 +76,6 @@
   <img src="https://img.shields.io/badge/MySQL-000000?style=for-the-badge&logo=mysql&logoColor=4479A1"/>
   <img src="https://img.shields.io/badge/AWS-000000?style=for-the-badge&logo=amazonaws&logoColor=FF9900"/>
 </p>
-
 
 ## 🚀 `> ./ejecutar_proyectosDestacados.sh`
 
@@ -102,7 +104,7 @@
 
 ---
 
-### 🧪 Laboratorio Integral de Ciberseguridad _(TFG - En desarrollo)_ 
+### 🧪 Laboratorio Integral de Ciberseguridad _(TFG - En desarrollo)_
 
 > Entorno virtualizado de laboratorio para evaluación práctica de seguridad ofensiva, DevSecOps, hardened cloud/web y SOC/IR.
 
@@ -169,9 +171,9 @@
       <code>Node.js</code> <code>Express</code> <code>PostgreSQL</code> <code>Docker</code> <code>GitHub Actions</code> <code>OpenAPI</code>
     </td>
     <td width="50%" valign="top">
-      <h3>🚗 <a href="https://github.com/OscarRenilla/ProyectoFinal_3-Eval_Programacion-LM">Concesionario</a></h3>
-      <blockquote>Gestión de concesionario - Proyecto final de evaluación con CRUD completo y base de datos SQL.<br><br>🔗 <a href="https://concesionario-two.vercel.app/">Ver en vivo</a></blockquote>
-      <code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>Java</code> <code>Spring Boot</code> <code>SQL</code>
+      <h3>☁️ <a href="https://github.com/OscarRenilla/ORION_S3.git">ORION S3</a></h3>
+      <blockquote>Sistema de almacenamiento de objetos compatible con Amazon S3 mediante RustFS. Administración de buckets, control de acceso IAM, versionado, replicación entre servidores y estrategias de copias de seguridad y recuperación ante desastres con Docker y Restic.</blockquote>
+      <code>Docker</code><code>Docker Compose</code><code>RustFS</code><code>AWS CLI</code><code>Amazon S3<code><code>PowerShell<code><code>Restic</code><code>JSON</code>
     </td>
   </tr>
   <tr>
@@ -179,6 +181,20 @@
       <h3>📊 <a href="https://github.com/OscarRenilla/gestor-notas">Gestor de Notas - (En desarrollo)</a></h3>
       <blockquote>Aplicación web y extensión de navegador para importar, analizar y gestionar calificaciones académicas mediante JSON, CSV o scripts de consola, con estadísticas y exportación.<br><br>🔗 <a href="https://oscarrenilla.github.io/gestor-notas/">Ver en vivo</a></blockquote>
       <code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>Chrome Extension</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3>💳 <a href="https://github.com/OscarRenilla/gestor-bocadillos">Gestor de Cuentas Escolar - (En desarrollo)</a></h3>
+      <h4>🏫 En uso real en un centro educativo❗</h4>      
+      <blockquote>Aplicación web local para gestionar pedidos diarios de bocadillos en portería, control de cobros y facturación en secretaría/administración, con listado imprimible para comedor y exportación a CSV/Excel.<br><br><!--🔗 <a href="https://enlace.com">Ver en vivo</a> ¡¡¡SUBIR A VERCEL PARA AÑADIR VISTA PREVIA DESDE AQUÍ!!! --></blockquote>
+      <code>Python</code> <code>Flask</code> <code>SQLite</code> <code>HTML</code> <code>CSS</code> <code>JavaScript</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🚗 <a href="https://github.com/OscarRenilla/ProyectoFinal_3-Eval_Programacion-LM">Concesionario</a></h3>
+      <blockquote>Gestión de concesionario - Proyecto final de evaluación con CRUD completo y base de datos SQL.<br><br>🔗 <a href="https://concesionario-two.vercel.app/">Ver en vivo</a></blockquote>
+      <code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>Java</code> <code>Spring Boot</code> <code>SQL</code>
+    </td>
     </td>
     <td width="50%" valign="top">
       <h3>🌐 <a href="https://github.com/OscarRenilla/MiPortfolio">Mi Portfolio</a></h3>
@@ -192,22 +208,22 @@
 
 ## 📚 `> cat /var/log/formacion.log`
 
-| Titulación                                                 | Centro                | Período           |
-| ---------------------------------------------------------- | --------------------- | ----------------- |
+| Titulación                                                 | Centro                     | Período           |
+| ---------------------------------------------------------- | -------------------------- | ----------------- |
 | 🎓 **2º DAM** - Desarrollo de Aplicaciones Multiplataforma | FP - Prometeo by The Power | 2026 – Actualidad |
-| 🔐 **Máster en Ciberseguridad**                            | Prometeo by The Power | 2026 – Actualidad |
+| 🔐 **Máster en Ciberseguridad**                            | Prometeo by The Power      | 2026 – Actualidad |
 | 🎓 **1º DAM** - Desarrollo de Aplicaciones Multiplataforma | FP - Prometeo by The Power | 2025 – 2026       |
 
 ### 📘 Proyectos del Máster en Ciberseguridad
 
-| Proyecto                                                                                 | Tecnologías          |
-| ---------------------------------------------------------------------------------------- | -------------------- |
-| [Proyecto-1-HTML-CSS](https://github.com/OscarRenilla/Proyecto-1-HTML-CSS) [🔗 Ver en vivo](https://proyecto-1-html-css-delta.vercel.app/) | HTML · CSS           |
-| [proyecto2-katas-javascript](https://github.com/OscarRenilla/proyecto2-katas-javascript) | JavaScript           |
-| [proyecto3-KatasPython](https://github.com/OscarRenilla/proyecto3-KatasPython)           | Python               |
-| [proyecto4-SQL](https://github.com/OscarRenilla/proyecto4-SQL)                           | SQL                  |
-| [proyecto5-noSQL](https://github.com/OscarRenilla/proyecto5-noSQL)                       | JavaScript · MongoDB |
-| TFG - Laboratorio Integral Ciberseguridad *(En desarrollo)*                              | Kali Linux · Wazuh · Docker · DevSecOps · VirtualBox |
+| Proyecto                                                                                                                                   | Tecnologías                                          |
+| ------------------------------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------- |
+| [Proyecto-1-HTML-CSS](https://github.com/OscarRenilla/Proyecto-1-HTML-CSS) [🔗 Ver en vivo](https://proyecto-1-html-css-delta.vercel.app/) | HTML · CSS                                           |
+| [proyecto2-katas-javascript](https://github.com/OscarRenilla/proyecto2-katas-javascript)                                                   | JavaScript                                           |
+| [proyecto3-KatasPython](https://github.com/OscarRenilla/proyecto3-KatasPython)                                                             | Python                                               |
+| [proyecto4-SQL](https://github.com/OscarRenilla/proyecto4-SQL)                                                                             | SQL                                                  |
+| [proyecto5-noSQL](https://github.com/OscarRenilla/proyecto5-noSQL)                                                                         | JavaScript · MongoDB                                 |
+| TFG - Laboratorio Integral Ciberseguridad _(En desarrollo)_                                                                                | Kali Linux · Wazuh · Docker · DevSecOps · VirtualBox |
 
 ---
 
